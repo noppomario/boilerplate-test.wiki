@@ -2,8 +2,8 @@ Welcome to the boilerplate-test wiki!
 
 # メモ書き
 ## npm installにコケる
-普通に手順通りやるとnpm run sassでコケた
-以下をインストール後に実行することで回避できる
+普通に手順通りやるとnpm run sassでコケた\n
+以下をインストール後に実行することで回避できる\n
 npm install --save-dev gulp-sass
 
 ## コミットしないファイルの登録
