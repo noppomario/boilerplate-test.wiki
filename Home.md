@@ -10,9 +10,9 @@ npm install --save-dev gulp-sass
 cloneしたフォルダの直下に  
 .gitignore  
 を作成し、コミットしたくない除外フォルダ/ファイルを記述する。とりあえず以下は必須  
-.gitignore
+- .gitignore
   - 除外指定するファイル自身
-・node_module/
+- node_module/
   - npm install時に自動生成される。
   - rubyにおけるgemのようなもので、コミット不要。
     - 除外しないと、実装に関係ない部分なのに差分として表示されてしまう。(#しかも量がエグい)
